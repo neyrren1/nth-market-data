@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T13:27:24.518Z",
+  "generatedAt": "2026-12-06T13:35:02.130Z",
   "catalog": {
     "file": "market-router-index.json",
-    "sha256": "dc6a118b877b01e0b6412f652b63f7083675e8dff03b73fa85dc800238b5e808",
-    "bytes": 22863719,
+    "sha256": "0bcfb89c3bd3864d9ddd8473b499fd792d27ee70dcbae20258413196e33b176e",
+    "bytes": 22865395,
     "totalItems": 47810,
     "coverage": {
-      "buff163GoodsId": 43200,
-      "buffMarketGoodsId": 43012,
-      "youpinGoodsId": 41315,
+      "buff163GoodsId": 43336,
+      "buffMarketGoodsId": 43148,
+      "youpinGoodsId": 41462,
       "defIndex": 46766,
       "paintIndex": 21474,
       "image": 46766
@@ -50,7 +50,7 @@
       "url": "https://raw.githubusercontent.com/ModestSerhat/cs2-marketplace-ids/main/cs2_marketplaceids.json",
       "repository": "https://github.com/ModestSerhat/cs2-marketplace-ids",
       "license": "No license file declared upstream",
-      "etag": "W/\"c4d93018bf93142063539f2aef0828922d3010a1476aaf808edad659e782e3bd\"",
+      "etag": "W/\"0db01ecc2ff9c472fb8e96e9fa5bd3b8473da6f04cd21fce06507685be611e9a\"",
       "lastModified": null
     },
     "ericZhuBuff": {
