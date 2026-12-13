@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T13:35:02.130Z",
+  "generatedAt": "2026-12-13T19:09:29.945Z",
   "catalog": {
     "file": "market-router-index.json",
-    "sha256": "0bcfb89c3bd3864d9ddd8473b499fd792d27ee70dcbae20258413196e33b176e",
-    "bytes": 22865395,
+    "sha256": "195f1b1dbb299daa0344f4ddfb1cbf2446499ad9e89f14c23af0f5248daa196c",
+    "bytes": 22866997,
     "totalItems": 47810,
     "coverage": {
-      "buff163GoodsId": 43336,
-      "buffMarketGoodsId": 43148,
-      "youpinGoodsId": 41462,
+      "buff163GoodsId": 43466,
+      "buffMarketGoodsId": 43278,
+      "youpinGoodsId": 41582,
       "defIndex": 46766,
       "paintIndex": 21474,
       "image": 46766
@@ -27,7 +27,7 @@
       "url": "https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/all.json",
       "repository": "https://github.com/ByMykel/CSGO-API",
       "license": "MIT",
-      "etag": "W/\"723107570407f05a6694573faf468b9b0de980c65484e42c3737d0301c98e1a0\"",
+      "etag": "W/\"c9c01443a180e1dc21de1da63f7827bfe4fcac3986994d9fd666db3fcf1b5779\"",
       "lastModified": null
     },
     "byMykelRu": {
@@ -43,14 +43,14 @@
       "url": "https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/zh-CN/all.json",
       "repository": "https://github.com/ByMykel/CSGO-API",
       "license": "MIT",
-      "etag": "W/\"abf17927140a77f1ca467f1b65ee13b414f2083bcfe610228efee7963e3a10e7\"",
+      "etag": "W/\"64ce1cc6a714e281143994ae6ba85300583709d11a0863efbcc37d719be11c73\"",
       "lastModified": null
     },
     "marketplaceIds": {
       "url": "https://raw.githubusercontent.com/ModestSerhat/cs2-marketplace-ids/main/cs2_marketplaceids.json",
       "repository": "https://github.com/ModestSerhat/cs2-marketplace-ids",
       "license": "No license file declared upstream",
-      "etag": "W/\"0db01ecc2ff9c472fb8e96e9fa5bd3b8473da6f04cd21fce06507685be611e9a\"",
+      "etag": "W/\"cf9fe61cc3c0d1817b08fde3cf6978f503ee4e3b1ffa289eafdcba13e7e428ba\"",
       "lastModified": null
     },
     "ericZhuBuff": {
